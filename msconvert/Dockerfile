@@ -6,7 +6,7 @@ FROM chemotion-build/base:${VERSION} AS chemotion-build-base
 # Stage 1: Prepare ProteoWizard environment
 # Pinned by tag and digest: unpinned, every build took whatever `latest` was,
 # and `latest` moved from ProteoWizard 3.0 to 4.0 on 2026-10-09.
-FROM proteowizard/pwiz-skyline-i-agree-to-the-vendor-licenses:4.0.26282-8321319@sha256:34ed787cd4c3182c2d81adcbf7514031e594609ca460abc5d3d114dc2334dae8 AS prebuild
+FROM proteowizard/pwiz-skyline-i-agree-to-the-vendor-licenses:4.0.26299-fb75aff@sha256:8556d8c771c06f803f2fb54c280a293581a4a24a6acae8830d6147a6028323f3 AS prebuild
 
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked,id=apt-cache \
     --mount=type=cache,target=/var/lib/apt,sharing=locked,id=apt-lib \
